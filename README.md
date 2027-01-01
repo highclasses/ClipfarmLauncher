@@ -30,6 +30,21 @@
 
 Eight themes, any accent color, your own wallpaper, and switches for every part of the new tab page.
 
+<p align="center"><img src="docs/sites-banner.png" alt="Websites" width="100%"></p>
+
+<p align="center"><img src="docs/sites.png" alt="Saturn buttons inside YouTube, Roblox, Google and Modrinth" width="100%"></p>
+
+Saturn adds small buttons inside the pages of over 50 sites. They look like part of the site, and each one can be turned off in the menu under Site buttons.
+
+- **Roblox:** servers, game stats, item prices, profiles, friends and trades. Also on the DevForum and the Creator Hub.
+- **Video and music:** YouTube, YouTube Music, Twitch, Kick, TikTok, Prime Video, Spotify, SoundCloud.
+- **Social:** Instagram, X, Reddit, Threads, Facebook, Pinterest, Bluesky.
+- **Games:** Steam, itch.io, GOG, PlayStation, Xbox, Modrinth, GameBanana, Fandom.
+- **Work and search:** Google, DuckDuckGo, GitHub, Stack Overflow, Wikipedia, ChatGPT, Gemini.
+- **Shopping:** Amazon, eBay, AliExpress, Walmart.
+
+A site's buttons load only when you visit it. None of them load in incognito. Sites change often, so a button can go missing until the next update.
+
 <p align="center"><img src="docs/tools-banner.png" alt="Tools" width="100%"></p>
 
 <p align="center"><img src="docs/panels.png" alt="The menu on a video, the limits, and snoozed tabs" width="100%"></p>
@@ -37,7 +52,6 @@ Eight themes, any accent color, your own wallpaper, and switches for every part 
 - Videos: pop out into a small player, loop a part, save a picture, download or clip.
 - Volume for each tab, and Saturn can remember it per site.
 - Snooze a tab and it comes back when you picked.
-- Roblox: copy the ID of any game or item.
 - Any page: split view, dark mode, reading view, screenshots and links without trackers.
 - The shield turns blocking off for one site: just once, for an hour, or always.
 
