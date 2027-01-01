@@ -12,7 +12,17 @@
 - Tabs that are pinned, playing sound, downloading or holding text you typed stay loaded.
 - Ads and trackers are blocked from the start.
 - Game Mode unloads every tab that is not busy, in one click.
+- Pick how much RAM and CPU Saturn may use. The CPU limit works while it is minimized or behind a game.
 - Your tabs come back after you close Saturn or restart your PC.
+
+<p align="center"><img src="docs/windows-banner.png" alt="Windows" width="100%"></p>
+
+<p align="center"><img src="docs/incognito.png" alt="An incognito window" width="100%"></p>
+
+- Open several windows and move tabs between them.
+- Incognito keeps no history and does not use your logins.
+- Right-click Saturn in the taskbar for a new tab, a new window, incognito and the sites you visit most.
+- Bring over bookmarks, history and emails from Chrome, Brave, Edge or Opera.
 
 <p align="center"><img src="docs/themes-banner.png" alt="Themes" width="100%"></p>
 
@@ -22,9 +32,11 @@ Eight themes, any accent color, your own wallpaper, and switches for every part 
 
 <p align="center"><img src="docs/tools-banner.png" alt="Tools" width="100%"></p>
 
-<p align="center"><img src="docs/panels.png" alt="The tools for a video, the tools for Roblox, and the shield" width="100%"></p>
+<p align="center"><img src="docs/panels.png" alt="The menu on a video, the limits, and snoozed tabs" width="100%"></p>
 
-- Videos: pop out, loop a part, save a picture, download or clip.
+- Videos: pop out into a small player, loop a part, save a picture, download or clip.
+- Volume for each tab, and Saturn can remember it per site.
+- Snooze a tab and it comes back when you picked.
 - Roblox: copy the ID of any game or item.
 - Any page: split view, dark mode, reading view, screenshots and links without trackers.
 - The shield turns blocking off for one site: just once, for an hour, or always.
@@ -44,5 +56,5 @@ Used to be called Clipfarm Launcher. If you have that, it updates to Saturn by i
 - Ad blocking: [uBlock Origin Lite](https://github.com/uBlockOrigin/uBOL-home) by Raymond Hill, GPLv3. Its source and license are in the app's `ublock-lite` folder.
 - Sponsor times: [SponsorBlock](https://sponsor.ajay.app/), CC BY-NC-SA 4.0.
 - Video downloads: yt-dlp, FFmpeg and QuickJS-ng, fetched from their official releases the first time you download a video.
-- Font and icons: Inter (OFL) and Lucide (ISC). Licenses are in the app's `licenses` folder.
+- Font: Inter (OFL). One icon is from Lucide (ISC). Licenses are in the app's `licenses` folder.
 - Installer and updates: [Velopack](https://github.com/velopack/velopack), MIT.
