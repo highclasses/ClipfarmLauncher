@@ -1,20 +1,35 @@
-<p align="center"><img src="docs/banner.jpg" alt="Saturn" width="100%"></p>
+<p align="center"><img src="docs/banner.png" alt="Saturn" width="100%"></p>
 
 <p align="center">A small, fast Windows browser.</p>
 
 <p align="center"><a href="https://github.com/highclasses/Saturn/releases/latest/download/Saturn-Setup.exe"><b>Download for Windows</b></a></p>
 
-<p align="center"><img src="docs/home.png" alt="The Saturn new tab page" width="100%"></p>
+<p align="center"><img src="docs/opening.gif" alt="The Saturn new tab page opening" width="100%"></p>
 
-## What you get
+<p align="center"><img src="docs/speed-banner.png" alt="Speed" width="100%"></p>
 
-- Tabs you are not using go to sleep, then unload, so they stop using CPU and RAM.
-- Ads and trackers are blocked from the start. Turn it off per site with the shield.
-- Tabs come back after you close it or restart your PC.
-- Tools for YouTube, Roblox, Reddit and more.
-- Themes, colors and wallpapers.
+- Tabs you are not using sleep after 15 seconds and unload after 2 minutes, so they stop using CPU and RAM. You can change when they unload.
+- Tabs that are pinned, playing sound, downloading or holding text you typed stay loaded.
+- Ads and trackers are blocked from the start.
+- Game Mode unloads every tab that is not busy, in one click.
+- Your tabs come back after you close Saturn or restart your PC.
 
-## Install
+<p align="center"><img src="docs/themes-banner.png" alt="Themes" width="100%"></p>
+
+<p align="center"><img src="docs/themes.png" alt="The Grape and Light themes" width="100%"></p>
+
+Eight themes, any accent color, your own wallpaper, and switches for every part of the new tab page.
+
+<p align="center"><img src="docs/tools-banner.png" alt="Tools" width="100%"></p>
+
+<p align="center"><img src="docs/panels.png" alt="The tools for a video, the tools for Roblox, and the shield" width="100%"></p>
+
+- Videos: pop out, loop a part, save a picture, download or clip.
+- Roblox: copy the ID of any game or item.
+- Any page: split view, dark mode, reading view, screenshots and links without trackers.
+- The shield turns blocking off for one site: just once, for an hour, or always.
+
+<p align="center"><img src="docs/install-banner.png" alt="Install" width="100%"></p>
 
 1. Run `Saturn-Setup.exe`.
 2. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**. It shows up because the app is not signed.
