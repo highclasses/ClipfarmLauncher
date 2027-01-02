@@ -28,7 +28,7 @@
 
 <p align="center"><img src="docs/themes.png" alt="The Grape and Light themes" width="100%"></p>
 
-Eight themes, any accent color, your own wallpaper, and switches for every part of the new tab page.
+Eight themes, an accent color that colors the whole browser, your own wallpaper, and switches for every part of the new tab page.
 
 <p align="center"><img src="docs/sites-banner.png" alt="Websites" width="100%"></p>
 
@@ -51,13 +51,15 @@ A site's buttons load only when you visit it. None of them load in incognito. Si
 
 - Orbit: sticky notes with text, lists and pictures. Pin one to keep it on top, even after you close the browser window.
 - Videos: pop out into a small player, loop a part, save a picture, download or clip.
-- Volume for each tab, and Saturn can remember it per site.
+- Volume for each tab, up to 500%, and Saturn can remember it per site. Some sites block the boost and stay at 100%.
 - Snooze a tab and it comes back when you picked.
 - Save your open tabs as a set and open them again later.
 - Alt+Q jumps back to your last tab, and a closed tab has an Undo.
 - Back up your settings, bookmarks, tab sets and theme to one file. Passwords, logins and history are never in it.
 - Type the start of a site name and Saturn fills in the rest.
 - Any page: split view, dark mode, reading view, screenshots and links without trackers.
+- Developer tools open inside the page with F12.
+- The link button opens the real page behind an ad link. It uses bypass.city, and only when you press Skip.
 - The shield turns blocking off for one site: just once, for an hour, or always.
 
 <p align="center"><img src="docs/install-banner.png" alt="Install" width="100%"></p>
