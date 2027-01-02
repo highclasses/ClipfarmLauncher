@@ -51,7 +51,7 @@ A site's buttons load only when you visit it. None of them load in incognito. Si
 
 - Orbit: sticky notes with text, lists and pictures. Pin one to keep it on top, even after you close the browser window.
 - Videos: pop out into a small player, loop a part, save a picture, download or clip.
-- Volume for each tab, up to 500%, and Saturn can remember it per site. Some sites block the boost and stay at 100%.
+- Volume up to 500% and a bass slider for each tab. Saturn can remember both per site. Some sites block them and stay as they are.
 - Snooze a tab and it comes back when you picked.
 - Save your open tabs as a set and open them again later.
 - Alt+Q jumps back to your last tab, and a closed tab has an Undo.
