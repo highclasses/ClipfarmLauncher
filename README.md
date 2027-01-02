@@ -11,7 +11,7 @@
 - Tabs you are not using sleep after 15 seconds and unload after 2 minutes, so they stop using CPU and RAM. You can change when they unload.
 - Tabs that are pinned, playing sound, downloading or holding text you typed stay loaded.
 - Ads and trackers are blocked from the start.
-- Game Mode unloads every tab that is not busy, in one click.
+- Game Mode unloads every tab that is not busy, in one click. It also turns on by itself when a fullscreen game opens.
 - Pick how much RAM and CPU Saturn may use. The CPU limit works while it is minimized or behind a game.
 - Your tabs come back after you close Saturn or restart your PC.
 
@@ -52,6 +52,9 @@ A site's buttons load only when you visit it. None of them load in incognito. Si
 - Videos: pop out into a small player, loop a part, save a picture, download or clip.
 - Volume for each tab, and Saturn can remember it per site.
 - Snooze a tab and it comes back when you picked.
+- Save your open tabs as a set and open them again later.
+- Alt+Q jumps back to your last tab, and a closed tab has an Undo.
+- Back up your settings, bookmarks, tab sets and theme to one file. Passwords, logins and history are never in it.
 - Any page: split view, dark mode, reading view, screenshots and links without trackers.
 - The shield turns blocking off for one site: just once, for an hour, or always.
 
